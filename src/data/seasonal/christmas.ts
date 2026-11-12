@@ -4,7 +4,8 @@
  * Gunes_Christmas_Set_Menu (1).pdf (Enfield), client, 2026-10-05.
  *
  * The two branches share everything except one main course:
- * Walthamstow offers Mix Doner, Enfield offers Lamb or Chicken Sauté.
+ * Enfield adds Lamb or Chicken Sauté; Walthamstow's Mix Doner was removed
+ * at the client's request on 2026-11-12.
  *
  * Allergen codes follow the PRINT menu's own key, which differs from the
  * à la carte schema in menus/types.ts (there S = Soya; here S = Sesame).
@@ -82,11 +83,6 @@ const specialMixGrill: ChristmasDish = {
     "One lamb chop, one adana, two chicken shish, two lamb shish and three chicken wings, served with rice and salad",
 };
 
-const mixDoner: ChristmasDish = {
-  name: "Mix Doner",
-  description: "Our mouthwatering mix of lamb and chicken doner, served with rice and salad",
-};
-
 const lambOrChickenSaute: ChristmasDish = {
   name: "Lamb or Chicken Sauté",
   description:
@@ -144,7 +140,7 @@ const allergenKey = [
 const disclaimer =
   "Please tell a member of the team about any allergies or dietary requirements before ordering. Our dishes are prepared in a kitchen where allergens are present, so we cannot guarantee any dish is free from traces.";
 
-function buildMenu(branch: string, branchName: string, secondMain: ChristmasDish): ChristmasMenu {
+function buildMenu(branch: string, branchName: string, branchMains: ChristmasDish[]): ChristmasMenu {
   return {
     branch,
     branchName,
@@ -153,7 +149,7 @@ function buildMenu(branch: string, branchName: string, secondMain: ChristmasDish
     courses: [
       arrival,
       starters,
-      { id: "main", title: "Main Course", kind: "choose", dishes: [specialMixGrill, secondMain, ...sharedMains] },
+      { id: "main", title: "Main Course", kind: "choose", dishes: [specialMixGrill, ...branchMains, ...sharedMains] },
       dessert,
     ],
     allergenKey,
@@ -163,8 +159,8 @@ function buildMenu(branch: string, branchName: string, secondMain: ChristmasDish
 }
 
 export const christmasMenus: Record<string, ChristmasMenu> = {
-  enfield: buildMenu("enfield", "Enfield", lambOrChickenSaute),
-  walthamstow: buildMenu("walthamstow", "Walthamstow", mixDoner),
+  enfield: buildMenu("enfield", "Enfield", [lambOrChickenSaute]),
+  walthamstow: buildMenu("walthamstow", "Walthamstow", []),
 };
 
 export const christmasBranchSlugs = Object.keys(christmasMenus);
