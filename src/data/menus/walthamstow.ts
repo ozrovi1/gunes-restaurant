@@ -345,24 +345,6 @@ export const walthamstowMenu: BranchMenu = {
       note: "All our kebabs are served with bulgur, rice & salad. Prices shown Regular / Large where applicable.",
       items: [
         {
-          name: "Lamb or Chicken Doner",
-          description: "Lamb or chicken slices layered on one huge skewer and then slowly cooked for maximum tongue-bursting flavours",
-          price: "15.9",
-          allergens: ["D"],
-        },
-        {
-          name: "Mixed Doner",
-          description: "Lamb and chicken doner",
-          price: "15.9",
-          allergens: ["D"],
-        },
-        {
-          name: "Meat and Chips",
-          description: "Lamb and chicken doner served with chips",
-          price: "15.9",
-          allergens: ["D"],
-        },
-        {
           name: "Lamb Shish Kebab",
           description: "Marinated fillet of lamb, grilled to delight on skewer",
           price: "19.9",
@@ -404,11 +386,6 @@ export const walthamstowMenu: BranchMenu = {
           allergens: ["N"],
         },
         {
-          name: "Combination Kebab",
-          description: "Lamb doner, chicken doner & chicken shish",
-          price: "23.9",
-        },
-        {
           name: "Cheff Special",
           description: "Lamb shish, chicken shish & lamb kofte",
           price: "26.5",
@@ -431,12 +408,6 @@ export const walthamstowMenu: BranchMenu = {
       name: "Kebabs with Yoghurt",
       note: "All our kebabs are served with bulgur, rice & salad",
       items: [
-        {
-          name: "Lamb or Chicken Iskender Kebab",
-          description: "Sliced lamb or chicken doner on a bed of bread, topped with tomato sauce and yoghurt, then drizzled with butter and herbs",
-          price: "19.9",
-          allergens: ["D"],
-        },
         {
           name: "Lamb or Chicken Sarma Beyti",
           description: "Specially prepared minced lamb or chicken meat and herbs on skewers, char-grilled, wrapped in thin bread with cheddar cheese, served with butter, yoghurt and tomato sauce",
@@ -613,31 +584,31 @@ export const walthamstowMenu: BranchMenu = {
       items: [
         {
           name: "Chicken Special",
-          description: "Chicken Doner, Baby Chicken, Chicken Shish, Chicken Beyti and 8 pcs Chicken Wings. Add Small Cold Meze for +£12",
+          description: "Baby Chicken, Chicken Shish, Chicken Beyti and 8 pcs Chicken Wings. Add Small Cold Meze for +£12",
           price: "44.9",
           forPeople: "3",
         },
         {
           name: "Mixed Platter",
-          description: "Lamb Doner, Chicken Doner, Chicken Shish, Chicken Beyti, Adana Kebab, 4 pcs Chicken Wings and 4 pcs Lamb Ribs. Small Mezes: Houmus, Cacik & Patlican Salad",
+          description: "Chicken Shish, Chicken Beyti, Adana Kebab, 4 pcs Chicken Wings and 4 pcs Lamb Ribs. Small Mezes: Houmus, Cacik & Patlican Salad",
           price: "58.9",
           forPeople: "2-3",
         },
         {
           name: "Family Platter",
-          description: "Lamb Doner, Chicken Doner, Chicken Shish, Lamb Shish, Chicken Beyti, Adana Kebab, 8 pcs Chicken Wings and 8 pcs Lamb Ribs. Small Mezes: Houmus, Cacik & Patlican Salad",
+          description: "Chicken Shish, Lamb Shish, Chicken Beyti, Adana Kebab, 8 pcs Chicken Wings and 8 pcs Lamb Ribs. Small Mezes: Houmus, Cacik & Patlican Salad",
           price: "72.9",
           forPeople: "4",
         },
         {
           name: "Güneş Jumbo Platter",
-          description: "Lamb Doner, Chicken Doner, Lamb Shish, Chicken Shish, Chicken Beyti, Adana Kebab, 8 pcs Chicken Wings, 8 pcs Lamb Ribs and 4 pcs Lamb Chops. Small Mezes: Houmus, Cacik & Patlican Salad",
+          description: "Lamb Shish, Chicken Shish, Chicken Beyti, Adana Kebab, 8 pcs Chicken Wings, 8 pcs Lamb Ribs and 4 pcs Lamb Chops. Small Mezes: Houmus, Cacik & Patlican Salad",
           price: "89.9",
           forPeople: "5",
         },
         {
           name: "Loyalty Special",
-          description: "Lamb Doner, Chicken Doner, Lamb Shish, Chicken Shish, Chicken Beyti, Adana Kebab, 8 pcs Chicken Wings, Baby Chicken, Quils, 8 pcs Lamb Ribs and 4 pcs Lamb Chops. Small Mezes: Houmus, Cacik & Patlican Salad",
+          description: "Lamb Shish, Chicken Shish, Chicken Beyti, Adana Kebab, 8 pcs Chicken Wings, Baby Chicken, Quils, 8 pcs Lamb Ribs and 4 pcs Lamb Chops. Small Mezes: Houmus, Cacik & Patlican Salad",
           price: "115",
           forPeople: "6-7",
         },
